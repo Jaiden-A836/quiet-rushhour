@@ -1,0 +1,28 @@
+[package]
+name = "quiet-rushhour"
+version = "0.1.0"
+edition = "2021"
+description = "Quiet Rushhour is a dodging game with Lane Hopper movement, Wall Gaps as hazards and Crossing Goal rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "quiet_rushhour"
+path = "src/lib.rs"
+
+[[bin]]
+name = "quiet-rushhour"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

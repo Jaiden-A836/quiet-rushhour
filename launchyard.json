@@ -1,0 +1,94 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Quiet Rushhour",
+    "slug": "quiet-rushhour",
+    "genre": "runner",
+    "seed": 85008486,
+    "os_target": "macos",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "wall_gaps",
+        "name": "Wall Gaps",
+        "desc": "Rows of blocks with gaps to slip through"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "lane_hop",
+        "name": "Lane Hopper",
+        "desc": "Hop between fixed lanes"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "crossing_goal",
+        "name": "Crossing Goal",
+        "desc": "Cross to the top again and again",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. Hold a key to keep moving.",
+          "intro": "Cross the field to the top, again and again. Every crossing is busier."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "neon",
+        "name": "Neon Glow",
+        "desc": "Glowing vector shapes on a dark board",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "frame": "solid",
+          "radius": "10px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "solar_pop",
+        "name": "Solar Pop",
+        "desc": "Sunny yellow on dark olive, bright triangle-wave sound",
+        "extra": {
+          "accent": "#FACC15",
+          "bg": "#1C1905",
+          "danger": "#F97316",
+          "root": "164.81",
+          "scale": "0, 2, 4, 5, 7, 9, 11",
+          "tempo": "144",
+          "text": "#FFF7D1",
+          "wave": "Triangle"
+        }
+      }
+    },
+    "params": {
+      "hazards": 2,
+      "height": 16,
+      "hue_shift": -22,
+      "lanes": 3,
+      "targets": 4,
+      "tick_ms": 108,
+      "tone_shift": -3,
+      "turn_limit": 510,
+      "width": 15
+    },
+    "description": "Quiet Rushhour is a dodging game with Lane Hopper movement, Wall Gaps as hazards and Crossing Goal rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "c7c74767e74a6d045d03b0c50d1ce5d5f75ac5bca200ace501e75e4ba4e5116c",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
